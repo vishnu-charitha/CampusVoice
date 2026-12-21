@@ -2,6 +2,10 @@
 
 Independent English + Telugu college voice-helpdesk starter.
 
+## 🎥 Project Demo
+
+[Watch CampusVoice Demo](https://drive.google.com/file/d/1KFjXEPJDnLGQ4ZeXo24PJ9i1_z-zrLOG/view?usp=drivesdk)
+
 ## First working feature
 A browser-based voice loop:
 1. Select English or Telugu.
